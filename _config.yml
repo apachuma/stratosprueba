@@ -1,0 +1,4 @@
+# GitHub Pages: no publicar documentación ni el generador (carpetas con "_" ya se excluyen por defecto)
+exclude:
+  - README.md
+  - _generador

@@ -1,0 +1,16 @@
+# GoDaddy (Apache): redirecciones permanentes desde las URLs del sitio anterior
+Redirect 301 /la-firma.html https://www.stratosbridgecapital.com/index.html
+Redirect 301 /quienes-somos.html https://www.stratosbridgecapital.com/index.html
+Redirect 301 /soluciones.html https://www.stratosbridgecapital.com/sma.html
+Redirect 301 /modelo.html https://www.stratosbridgecapital.com/sma.html
+Redirect 301 /insights.html https://www.stratosbridgecapital.com/
+
+# Caché de recursos estáticos
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+</IfModule>

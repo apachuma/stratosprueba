@@ -1,53 +1,14 @@
 /* Stratos Bridge Capital — script del sitio (rediseño nov-2026)
-   - Idioma: atributos data-es / data-en (+ data-es-ph / data-en-ph para placeholders,
-     data-es-al / data-en-al para aria-label). Cambio sin recargar la página
-     (evita el loop de recarga del sitio anterior).
+   - Idioma: versiones estáticas separadas (/ y /en/), sin intercambio de textos por JS.
    - Menú desplegable "Cómo Trabajamos": funciona con click/touch y teclado.
    - Menú móvil off-canvas: el overlay queda oculto (visibility:hidden) cuando
      está cerrado, para no bloquear toques en iOS/Android.
    - Formulario de contacto vía Formspree (fetch, sin recargar). */
 (function () {
   'use strict';
-  var KEY = 'sbc-lang';
-
-  function storedLang() {
-    try { return localStorage.getItem(KEY) === 'en' ? 'en' : 'es'; } catch (e) { return 'es'; }
-  }
-
-  // Recorre los elementos bilingües y aplica el idioma (nombre heredado del sitio anterior)
-  function walkAndReplace(lang) {
-    var els = document.querySelectorAll('[data-es][data-en]');
-    for (var i = 0; i < els.length; i++) {
-      var v = els[i].getAttribute('data-' + lang);
-      if (els[i].innerHTML !== v) els[i].innerHTML = v;
-    }
-    var ph = document.querySelectorAll('[data-es-ph]');
-    for (var j = 0; j < ph.length; j++) ph[j].setAttribute('placeholder', ph[j].getAttribute('data-' + lang + '-ph'));
-    var al = document.querySelectorAll('[data-es-al]');
-    for (var k = 0; k < al.length; k++) al[k].setAttribute('aria-label', al[k].getAttribute('data-' + lang + '-al'));
-    var root = document.documentElement;
-    root.lang = lang;
-    var t = root.getAttribute('data-title-' + lang);
-    if (t) document.title = t;
-    var btns = document.querySelectorAll('[data-setlang]');
-    for (var b = 0; b < btns.length; b++) {
-      var on = btns[b].getAttribute('data-setlang') === lang;
-      btns[b].classList.toggle('on', on);
-      btns[b].setAttribute('aria-pressed', on ? 'true' : 'false');
-    }
-  }
-
-  function setLang(lang) {
-    try { localStorage.setItem(KEY, lang); } catch (e) {}
-    walkAndReplace(lang);
-  }
-  window.setLang = setLang;
+  // Idioma: cada idioma tiene sus propias URLs (español en /, inglés en /en/),
+  // así Google indexa ambas versiones. El selector ESP | ENG son enlaces normales.
   window.sbcLang = function () { return document.documentElement.lang === 'en' ? 'en' : 'es'; };
-
-  document.addEventListener('click', function (e) {
-    var lb = e.target.closest('[data-setlang]');
-    if (lb) { e.preventDefault(); setLang(lb.getAttribute('data-setlang')); }
-  });
 
   // ---- Desplegable ----
   var dds = document.querySelectorAll('.dd');
@@ -113,6 +74,4 @@
     });
   }
 
-  // Aplicar idioma guardado
-  if (storedLang() === 'en') walkAndReplace('en'); else walkAndReplace('es');
 })();

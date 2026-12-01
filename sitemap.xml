@@ -1,11 +1,129 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.stratosbridgecapital.com/</loc></url>
-  <url><loc>https://www.stratosbridgecapital.com/sma.html</loc></url>
-  <url><loc>https://www.stratosbridgecapital.com/acceso-institucional.html</loc></url>
-  <url><loc>https://www.stratosbridgecapital.com/liquidez.html</loc></url>
-  <url><loc>https://www.stratosbridgecapital.com/track-record.html</loc></url>
-  <url><loc>https://www.stratosbridgecapital.com/notas-estructuradas.html</loc></url>
-  <url><loc>https://www.stratosbridgecapital.com/equipo.html</loc></url>
-  <url><loc>https://www.stratosbridgecapital.com/contacto.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.stratosbridgecapital.com/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.stratosbridgecapital.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.stratosbridgecapital.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.stratosbridgecapital.com/"/>
+  </url>
+  <url>
+    <loc>https://www.stratosbridgecapital.com/en/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.stratosbridgecapital.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.stratosbridgecapital.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.stratosbridgecapital.com/"/>
+  </url>
+  <url>
+    <loc>https://www.stratosbridgecapital.com/sma.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.stratosbridgecapital.com/sma.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.stratosbridgecapital.com/en/sma.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.stratosbridgecapital.com/sma.html"/>
+  </url>
+  <url>
+    <loc>https://www.stratosbridgecapital.com/en/sma.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.stratosbridgecapital.com/sma.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.stratosbridgecapital.com/en/sma.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.stratosbridgecapital.com/sma.html"/>
+  </url>
+  <url>
+    <loc>https://www.stratosbridgecapital.com/acceso-institucional.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.stratosbridgecapital.com/acceso-institucional.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.stratosbridgecapital.com/en/acceso-institucional.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.stratosbridgecapital.com/acceso-institucional.html"/>
+  </url>
+  <url>
+    <loc>https://www.stratosbridgecapital.com/en/acceso-institucional.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.stratosbridgecapital.com/acceso-institucional.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.stratosbridgecapital.com/en/acceso-institucional.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.stratosbridgecapital.com/acceso-institucional.html"/>
+  </url>
+  <url>
+    <loc>https://www.stratosbridgecapital.com/liquidez.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.stratosbridgecapital.com/liquidez.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.stratosbridgecapital.com/en/liquidez.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.stratosbridgecapital.com/liquidez.html"/>
+  </url>
+  <url>
+    <loc>https://www.stratosbridgecapital.com/en/liquidez.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.stratosbridgecapital.com/liquidez.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.stratosbridgecapital.com/en/liquidez.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.stratosbridgecapital.com/liquidez.html"/>
+  </url>
+  <url>
+    <loc>https://www.stratosbridgecapital.com/track-record.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.stratosbridgecapital.com/track-record.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.stratosbridgecapital.com/en/track-record.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.stratosbridgecapital.com/track-record.html"/>
+  </url>
+  <url>
+    <loc>https://www.stratosbridgecapital.com/en/track-record.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.stratosbridgecapital.com/track-record.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.stratosbridgecapital.com/en/track-record.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.stratosbridgecapital.com/track-record.html"/>
+  </url>
+  <url>
+    <loc>https://www.stratosbridgecapital.com/notas-estructuradas.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.stratosbridgecapital.com/notas-estructuradas.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.stratosbridgecapital.com/en/notas-estructuradas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.stratosbridgecapital.com/notas-estructuradas.html"/>
+  </url>
+  <url>
+    <loc>https://www.stratosbridgecapital.com/en/notas-estructuradas.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.stratosbridgecapital.com/notas-estructuradas.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.stratosbridgecapital.com/en/notas-estructuradas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.stratosbridgecapital.com/notas-estructuradas.html"/>
+  </url>
+  <url>
+    <loc>https://www.stratosbridgecapital.com/equipo.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.stratosbridgecapital.com/equipo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.stratosbridgecapital.com/en/equipo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.stratosbridgecapital.com/equipo.html"/>
+  </url>
+  <url>
+    <loc>https://www.stratosbridgecapital.com/en/equipo.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.stratosbridgecapital.com/equipo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.stratosbridgecapital.com/en/equipo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.stratosbridgecapital.com/equipo.html"/>
+  </url>
+  <url>
+    <loc>https://www.stratosbridgecapital.com/faq.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.stratosbridgecapital.com/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.stratosbridgecapital.com/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.stratosbridgecapital.com/faq.html"/>
+  </url>
+  <url>
+    <loc>https://www.stratosbridgecapital.com/en/faq.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.stratosbridgecapital.com/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.stratosbridgecapital.com/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.stratosbridgecapital.com/faq.html"/>
+  </url>
+  <url>
+    <loc>https://www.stratosbridgecapital.com/contacto.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.stratosbridgecapital.com/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.stratosbridgecapital.com/en/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.stratosbridgecapital.com/contacto.html"/>
+  </url>
+  <url>
+    <loc>https://www.stratosbridgecapital.com/en/contacto.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.stratosbridgecapital.com/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.stratosbridgecapital.com/en/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.stratosbridgecapital.com/contacto.html"/>
+  </url>
 </urlset>
